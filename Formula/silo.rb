@@ -4,28 +4,28 @@
 class Silo < Formula
   desc "Minimal, self-hostable headless CMS with JSON Schema collections"
   homepage "https://github.com/org-quicko/silo"
-  version "1.8.0"
+  version "1.9.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/org-quicko/silo/releases/download/v1.8.0/silo-1.8.0-darwin-arm64.tar.gz"
-      sha256 "049cbf2a8044013cd419b49dd89378b96f7147f10cdb87e0c23a976bc516dc4f"
+      url "https://github.com/org-quicko/silo/releases/download/v1.9.0/silo-1.9.0-darwin-arm64.tar.gz"
+      sha256 "5b29f09e928f89d403e2ff2980562d63a072e4566fb36d889b69bbacc1be643e"
     end
     on_intel do
-      url "https://github.com/org-quicko/silo/releases/download/v1.8.0/silo-1.8.0-darwin-x64.tar.gz"
-      sha256 "ad08454f5648d9125b6c58f24ab7e0abe91058ea3923fc8b818fb32137a0636c"
+      url "https://github.com/org-quicko/silo/releases/download/v1.9.0/silo-1.9.0-darwin-x64.tar.gz"
+      sha256 "b1c2e4b5ff98d95aa0928defa67ceb382bba75672dcf4a4a9601ff6ca50730ce"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/org-quicko/silo/releases/download/v1.8.0/silo-1.8.0-linux-arm64.tar.gz"
-      sha256 "2670282c65071fd640ef4be305f4b4eb49e74995073f26bc2ca0434e0d07c899"
+      url "https://github.com/org-quicko/silo/releases/download/v1.9.0/silo-1.9.0-linux-arm64.tar.gz"
+      sha256 "628d31b2c973032079ecf66331a85336fc02df337c9bd10dd3c97d6ee14d9b3a"
     end
     on_intel do
-      url "https://github.com/org-quicko/silo/releases/download/v1.8.0/silo-1.8.0-linux-x64.tar.gz"
-      sha256 "54fc14e685bcc496d90772bc90e35d5771b47c66083a01b05171b1229f46f456"
+      url "https://github.com/org-quicko/silo/releases/download/v1.9.0/silo-1.9.0-linux-x64.tar.gz"
+      sha256 "de5570abf575ea5610df8630d94037bc830247b957392de9298888ee3976bdfa"
     end
   end
 
