@@ -1,3 +1,6 @@
+# GENERATED from desktop/packaging/homebrew/sheet-tools.rb.tmpl by desktop/tools/render-cask.mjs.
+# Edit the template in org-quicko/sheet-json, not this file: the desktop
+# Homebrew workflow overwrites it on every published release.
 cask "sheet-tools" do
   arch arm: "arm64", intel: "x64"
 
